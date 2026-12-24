@@ -37,3 +37,15 @@ Open [the dashboard](http://127.0.0.1:8000/) after Uvicorn reports startup compl
 - For frontend development use Node 24. Run `npm ci`, `node --test src/utils/*.test.mjs`, then `npm run build` from frontend. The development launcher start_fireline.ps1 uses the Python launcher and an installed npm dependency tree on ports 8000 and 5173.
 - With Playwright and Chromium installed separately, run `python mission_acceptance.py` from this folder against the bundled dashboard. It blocks non-loopback browser requests. Run `python build_submission.py` to recreate the archive after rebuilding the UI.
 - SHA256SUMS.txt identifies the packaged files. Use only trusted local model artifacts. The uploader accepts dataset files, never user-supplied model code.
+
+## Research and Technical References
+
+**InnovateX · OOTY HACKS 2026** · [Research guide](research/README.md)
+
+- [Architecture traceability](research/ARCHITECTURE_TRACEABILITY.md) and [methodology](research/METHODOLOGY_JUSTIFICATION.md)
+- [Experiments and limitations](research/MODEL_EXPERIMENTS.md) and [original evidence](research/evidence/README.md)
+- [Academic papers](research/RESEARCH_PAPERS.md), [BibTeX](research/REFERENCES.bib) and [licensed PDFs](research/papers/README.md)
+- [Dataset attribution](research/DATASET_REFERENCES.md), [libraries](research/OPEN_SOURCE_REFERENCES.md) and [rights](research/LICENSE_AND_ATTRIBUTION.md)
+- [Verification report](research/REFERENCE_VERIFICATION.md)
+
+This retrospective review distinguishes next-day historical segmentation, ten-minute transitions and synthetic ignition. Field performance remains unverified.
