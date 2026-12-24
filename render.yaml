@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: fireline-innovatex
+    runtime: python
+    plan: free
+    branch: codex/render-free
+    buildCommand: |
+      set -eu
+      pip install --no-cache-dir -r backend/requirements.txt
+      # Serve requests from the same origin as the prebuilt dashboard.
+      sed -i 's|http://127.0.0.1:8000||g' frontend/dist/assets/*.js
+    startCommand: cd backend && python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
