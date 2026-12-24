@@ -1,0 +1,55 @@
+{
+  "model_name": "FIRELINE V8 Calibrated",
+  "version": "8.0",
+  "architecture": "Weighted UNet and Residual UNet Ensemble",
+  "task": "next_day_fire_presence",
+  "input_channels": 19,
+  "input_shape": [
+    19,
+    64,
+    64
+  ],
+  "output_shape": [
+    1,
+    64,
+    64
+  ],
+  "v5_weight": 0.65,
+  "v7_weight": 0.35,
+  "spatial_resolution_m": 1000,
+  "prediction_horizon_hours": 24,
+  "calibration_method": "Isotonic Regression",
+  "calibration_verified": true,
+  "classification_score_source": "raw_ensemble_score",
+  "display_probability_source": "calibrated_score",
+  "default_operating_mode": "Balanced",
+  "raw_classification_threshold": 0.40262070298194885,
+  "operating_thresholds": {
+    "Balanced": 0.4026207029819488,
+    "Recall 50%": 0.1693418622016906,
+    "Recall 60%": 0.0574886351823806,
+    "Recall 70%": 0.0224016159772872,
+    "Recall 80%": 0.0075747529044747,
+    "High Confidence": 0.9428120255470276
+  },
+  "supports_unconditional_ignition_prediction": false,
+  "supports_100m_10min_prediction": false,
+  "model_weights_modified": false,
+  "independent_test_completed": true,
+  "standalone_inference_ready": true,
+  "cpu_inference_verified": true,
+  "backend_integration_completed": false,
+  "deployment_status": "standalone_verified_ready_for_integration",
+  "python_version": "3.13.16",
+  "dependencies": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "pandas": "2.3.3"
+  },
+  "full_prediction_parity_verified": true,
+  "raw_input_end_to_end_verified": true,
+  "windows_compatibility_verified": false
+}

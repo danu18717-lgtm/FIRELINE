@@ -1,0 +1,41 @@
+{
+    "ignition_features": [
+        "elevation_m",
+        "slope_deg",
+        "vegetation_density",
+        "base_moisture_pct",
+        "dist_to_road_m",
+        "dist_to_settlement_m",
+        "temperature_c",
+        "relative_humidity_pct",
+        "wind_speed_ms",
+        "dead_fuel_moisture_pct",
+        "wind_dir_sin",
+        "wind_dir_cos",
+        "aspect_sin",
+        "aspect_cos",
+        "lightning_flag",
+        "human_access_index"
+    ],
+    "propagation_features": [
+        "elevation_m",
+        "slope_deg",
+        "vegetation_density",
+        "base_moisture_pct",
+        "dist_to_road_m",
+        "dist_to_settlement_m",
+        "temperature_c",
+        "relative_humidity_pct",
+        "wind_speed_ms",
+        "dead_fuel_moisture_pct",
+        "wind_dir_sin",
+        "wind_dir_cos",
+        "aspect_sin",
+        "aspect_cos",
+        "canopy_cover",
+        "fuel_load_kg_m2",
+        "burning_neighbors",
+        "precipitation_mm_10min",
+        "wind_alignment_cos"
+    ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "strategy": "none",
+    "mean_final_ha": 2312.43,
+    "mean_travel_m": 0.0,
+    "mean_suppressed": 0
+  },
+  {
+    "strategy": "nearest_greedy",
+    "mean_final_ha": 2191.9,
+    "mean_travel_m": 12819.2,
+    "mean_suppressed": 30.7
+  },
+  {
+    "strategy": "priority_greedy",
+    "mean_final_ha": 2252.07,
+    "mean_travel_m": 28030.1,
+    "mean_suppressed": 26.03
+  },
+  {
+    "strategy": "optimized",
+    "mean_final_ha": 2258.33,
+    "mean_travel_m": 27411.6,
+    "mean_suppressed": 26.03
+  },
+  {
+    "strategy": "improved_optimized",
+    "mean_final_ha": 2216.17,
+    "mean_travel_m": 14695.2,
+    "mean_suppressed": 30.47
+  }
+]

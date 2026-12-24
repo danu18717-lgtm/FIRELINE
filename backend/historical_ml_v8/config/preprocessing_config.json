@@ -1,0 +1,235 @@
+{
+    "version": "FIRELINE_V3",
+    "random_seed": 42,
+    "grid_size": 64,
+    "spatial_resolution_m": 1000,
+    "prediction_horizon_hours": 24,
+    "fit_split": "train",
+    "screening_bounds": {
+        "elevation": [
+            -500,
+            9000
+        ],
+        "NDVI": [
+            -10000,
+            10000
+        ],
+        "erc": [
+            0,
+            200
+        ],
+        "pdsi": [
+            -15,
+            15
+        ],
+        "population": [
+            0,
+            null
+        ],
+        "pr": [
+            0,
+            null
+        ],
+        "sph": [
+            0,
+            0.05
+        ],
+        "th": [
+            0,
+            360
+        ],
+        "tmmn": [
+            200,
+            330
+        ],
+        "tmmx": [
+            200,
+            350
+        ],
+        "vs": [
+            0,
+            60
+        ]
+    },
+    "small_negative_precipitation_threshold": -0.1,
+    "unknown_fire_label": -1,
+    "feature_parameters": {
+        "elevation": {
+            "median": 612.0,
+            "imputation_value": 612.0,
+            "mean": 896.5275943612725,
+            "std": 842.5987327522528,
+            "p01": 2.0,
+            "p99": 2956.0,
+            "valid_sample_count": 1917312
+        },
+        "NDVI": {
+            "median": 5516.0,
+            "imputation_value": 5516.0,
+            "mean": 5349.1869818266405,
+            "std": 2184.094005987839,
+            "p01": 0.0,
+            "p99": 8937.0,
+            "valid_sample_count": 1917312
+        },
+        "erc": {
+            "median": 49.43017578125,
+            "imputation_value": 49.43017578125,
+            "mean": 53.482903126765606,
+            "std": 25.076599942711557,
+            "p01": 11.45206069946289,
+            "p99": 104.09497833251953,
+            "valid_sample_count": 1916746
+        },
+        "pdsi": {
+            "median": -1.3553376197814941,
+            "imputation_value": -1.3553376197814941,
+            "mean": -0.7722421424982558,
+            "std": 2.4404509705675577,
+            "p01": -5.14838981628418,
+            "p99": 5.246767997741699,
+            "valid_sample_count": 1917310
+        },
+        "population": {
+            "median": 0.16701874136924744,
+            "imputation_value": 0.16701874136924744,
+            "mean": 30.53210207804474,
+            "std": 214.54858737998305,
+            "p01": 0.0,
+            "p99": 856.6640014648438,
+            "valid_sample_count": 1917312
+        },
+        "pr": {
+            "median": 0.0,
+            "imputation_value": 0.0,
+            "mean": 0.32490612512155903,
+            "std": 1.530645154967383,
+            "p01": 0.0,
+            "p99": 7.5144267082214355,
+            "valid_sample_count": 1914440
+        },
+        "sph": {
+            "median": 0.005613203626126051,
+            "imputation_value": 0.005613203626126051,
+            "mean": 0.006526197591460441,
+            "std": 0.003735429784999913,
+            "p01": 0.0011996693210676312,
+            "p99": 0.01778416708111763,
+            "valid_sample_count": 1917307
+        },
+        "th": {
+            "median": 208.08169555664062,
+            "imputation_value": 209.64112854003906,
+            "mean": 199.4047472855921,
+            "std": 71.14104140597269,
+            "p01": 32.95936584472656,
+            "p99": 328.6253662109375,
+            "valid_sample_count": 1912940,
+            "circular_strength": 0.4415014386177063
+        },
+        "tmmn": {
+            "median": 283.11431884765625,
+            "imputation_value": 283.11431884765625,
+            "mean": 282.88173759971346,
+            "std": 7.21744104360552,
+            "p01": 266.2353210449219,
+            "p99": 297.0848083496094,
+            "valid_sample_count": 1910280
+        },
+        "tmmx": {
+            "median": 299.8498229980469,
+            "imputation_value": 299.8498229980469,
+            "mean": 298.8042556858388,
+            "std": 7.415951006067724,
+            "p01": 278.76922607421875,
+            "p99": 312.7258605957031,
+            "valid_sample_count": 1910280
+        },
+        "vs": {
+            "median": 3.426292657852173,
+            "imputation_value": 3.426292657852173,
+            "mean": 3.627573879372965,
+            "std": 1.3070966891888887,
+            "p01": 1.3841825723648071,
+            "p99": 7.536562442779541,
+            "valid_sample_count": 1917305
+        }
+    },
+    "feature_channels": [
+        "elevation",
+        "terrain_slope",
+        "ndvi",
+        "erc",
+        "pdsi",
+        "log_population",
+        "precipitation",
+        "specific_humidity",
+        "wind_sin",
+        "wind_cos",
+        "temperature_min",
+        "temperature_max",
+        "wind_speed",
+        "temperature_range",
+        "previous_fire",
+        "previous_fire_valid",
+        "neighbor_fire_density",
+        "distance_to_fire",
+        "environmental_anomaly"
+    ],
+    "input_channels": 19,
+    "normalization": {
+        "method": "z_score",
+        "fit_split": "train",
+        "mean": [
+            896.5713199977364,
+            2.972251557143909,
+            0.535068098746222,
+            53.48364332018642,
+            -0.7728830194416729,
+            0.9657012621825998,
+            0.32456202037058546,
+            0.0065263273673235814,
+            0.0,
+            0.0,
+            9.732548676238187,
+            25.657988427312944,
+            3.6278358225117464,
+            15.925439751074757,
+            0.0,
+            0.0,
+            0.0,
+            23.941255194281943,
+            0.0
+        ],
+        "std": [
+            842.610351064606,
+            3.8740083294521983,
+            0.2185218565680919,
+            25.070320521390617,
+            2.440140510530802,
+            1.482977653191414,
+            1.5322537144812411,
+            0.0037351655404277042,
+            1.0,
+            1.0,
+            7.204935961929818,
+            7.402824378695422,
+            1.307364553905921,
+            3.3712682358632033,
+            1.0,
+            1.0,
+            1.0,
+            13.864532035620837,
+            1.0
+        ],
+        "preserved_channels": [
+            "previous_fire",
+            "previous_fire_valid",
+            "environmental_anomaly",
+            "neighbor_fire_density",
+            "wind_sin",
+            "wind_cos"
+        ],
+        "training_samples": 14979
+    }
+}

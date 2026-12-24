@@ -1,0 +1,72 @@
+{
+  "version": "FIRELINE_V8",
+  "cpu_inference_verified": true,
+  "cpu_gpu_comparison_completed": true,
+  "cpu_threads": 4,
+  "test_patches_verified": 64,
+  "cpu_model_loading_seconds": 0.11347762000013972,
+  "cpu_64_patch_inference_seconds": 1.3443728620000002,
+  "maximum_raw_difference": 3.635883331298828e-06,
+  "mean_raw_difference": 8.43843217523954e-09,
+  "maximum_calibration_difference": 0.0006711985915899277,
+  "classification_mismatches": 0,
+  "near_threshold_mismatches": 0,
+  "raw_tolerance": 0.0001,
+  "calibration_tolerance": 0.001,
+  "all_operating_modes_verified": true,
+  "process_memory_before_mb": 7773.3984375,
+  "process_memory_after_loading_mb": 7773.46875,
+  "process_memory_after_inference_mb": 7892.46484375,
+  "benchmark_results": [
+    {
+      "batch_size": 1,
+      "repetitions": 5,
+      "mean_latency_ms": 30.06008259990267,
+      "median_latency_ms": 30.130750999887823,
+      "p95_latency_ms": 30.692020400056208,
+      "latency_per_patch_ms": 30.06008259990267,
+      "patches_per_second": 33.26670832245943
+    },
+    {
+      "batch_size": 4,
+      "repetitions": 5,
+      "mean_latency_ms": 76.10711219986115,
+      "median_latency_ms": 77.02036099999532,
+      "p95_latency_ms": 78.350994399716,
+      "latency_per_patch_ms": 19.026778049965287,
+      "patches_per_second": 52.55750592002225
+    },
+    {
+      "batch_size": 8,
+      "repetitions": 5,
+      "mean_latency_ms": 146.1401468000986,
+      "median_latency_ms": 144.97288099983052,
+      "p95_latency_ms": 154.1385626000192,
+      "latency_per_patch_ms": 18.267518350012324,
+      "patches_per_second": 54.74197320290774
+    },
+    {
+      "batch_size": 16,
+      "repetitions": 5,
+      "mean_latency_ms": 353.65579359995536,
+      "median_latency_ms": 332.53178799986927,
+      "p95_latency_ms": 393.5172714001965,
+      "latency_per_patch_ms": 22.10348709999721,
+      "patches_per_second": 45.241730206458065
+    },
+    {
+      "batch_size": 32,
+      "repetitions": 5,
+      "mean_latency_ms": 651.8682111999624,
+      "median_latency_ms": 651.7171909999888,
+      "p95_latency_ms": 674.069017400052,
+      "latency_per_patch_ms": 20.370881599998825,
+      "patches_per_second": 49.08967710067382
+    }
+  ],
+  "model_weights_modified": false,
+  "calibrator_refitted": false,
+  "thresholds_modified": false,
+  "windows_compatibility_verified": false,
+  "backend_integration_completed": false
+}

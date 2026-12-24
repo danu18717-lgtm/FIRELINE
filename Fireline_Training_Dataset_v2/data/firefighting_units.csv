@@ -1,0 +1,7 @@
+unit_id,unit_type,speed_cells_per_step,water_capacity_litres,suppression_radius_cells,suppression_prob_per_burning_cell,max_active_steps,cooldown_steps,start_row,start_col,road_bound
+U1,ground_crew,0.4,100,1,0.35,12,4,60,18,0
+U2,ground_crew,0.4,100,1,0.35,12,4,36,63,0
+U3,ground_crew,0.4,100,1,0.35,12,4,28,53,0
+U4,fire_engine,1.2,2000,1,0.5,9,3,26,15,1
+U5,fire_engine,1.2,2000,1,0.5,9,3,28,32,1
+U6,helicopter,6.0,1500,2,0.7,3,6,23,44,0

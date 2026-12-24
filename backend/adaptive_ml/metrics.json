@@ -1,0 +1,11 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "train_s": 0.51,
+  "full_val_ap": 0.5142,
+  "test_metrics": {
+    "test_ap": 0.5751,
+    "test_roc_auc": 0.8319,
+    "test_f1_at_03": 0.5818,
+    "test_brier": 0.11842
+  }
+}

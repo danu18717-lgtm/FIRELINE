@@ -1,0 +1,446 @@
+[
+  {
+    "scenario_id": "BLIND01",
+    "cutoff_step": 18,
+    "forecast": {
+      "mode": "physics_only",
+      "agg_method": "noisy_or",
+      "n_runs": 5,
+      "execution_time_ms": 101.74,
+      "expected_affected_10m_ha": 198.0,
+      "expected_affected_30m_ha": 456.2,
+      "expected_affected_60m_ha": 883.2,
+      "units": [
+        {
+          "unit_id": "U1",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 12.6,
+          "predicted_new_60m": 32.0
+        },
+        {
+          "unit_id": "U2",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 10.6,
+          "predicted_new_60m": 25.8
+        },
+        {
+          "unit_id": "U3",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 14.2,
+          "predicted_new_60m": 40.0
+        },
+        {
+          "unit_id": "U4",
+          "estimated_burning_cells": 7,
+          "predicted_new_30m": 23.2,
+          "predicted_new_60m": 49.6
+        },
+        {
+          "unit_id": "U5",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 16.8,
+          "predicted_new_60m": 41.6
+        },
+        {
+          "unit_id": "U6",
+          "estimated_burning_cells": 15,
+          "predicted_new_30m": 46.6,
+          "predicted_new_60m": 89.2
+        },
+        {
+          "unit_id": "U7",
+          "estimated_burning_cells": 10,
+          "predicted_new_30m": 37.4,
+          "predicted_new_60m": 79.2
+        },
+        {
+          "unit_id": "U8",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 20.4,
+          "predicted_new_60m": 46.6
+        },
+        {
+          "unit_id": "U9",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 8.6,
+          "predicted_new_60m": 18.6
+        },
+        {
+          "unit_id": "U10",
+          "estimated_burning_cells": 13,
+          "predicted_new_30m": 42.8,
+          "predicted_new_60m": 92.8
+        },
+        {
+          "unit_id": "U11",
+          "estimated_burning_cells": 13,
+          "predicted_new_30m": 46.4,
+          "predicted_new_60m": 101.2
+        },
+        {
+          "unit_id": "U12",
+          "estimated_burning_cells": 8,
+          "predicted_new_30m": 21.4,
+          "predicted_new_60m": 37.0
+        },
+        {
+          "unit_id": "U13",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 19.4,
+          "predicted_new_60m": 49.4
+        },
+        {
+          "unit_id": "U14",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 20.2,
+          "predicted_new_60m": 44.0
+        },
+        {
+          "unit_id": "U15",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 11.6,
+          "predicted_new_60m": 27.0
+        },
+        {
+          "unit_id": "U16",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 5.0,
+          "predicted_new_60m": 10.2
+        }
+      ]
+    }
+  },
+  {
+    "scenario_id": "BLIND01",
+    "cutoff_step": 30,
+    "forecast": {
+      "mode": "physics_only",
+      "agg_method": "noisy_or",
+      "n_runs": 5,
+      "execution_time_ms": 174.96,
+      "expected_affected_10m_ha": 289.4,
+      "expected_affected_30m_ha": 648.6,
+      "expected_affected_60m_ha": 1148.6,
+      "units": [
+        {
+          "unit_id": "U1",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 23.8,
+          "predicted_new_60m": 51.2
+        },
+        {
+          "unit_id": "U2",
+          "estimated_burning_cells": 7,
+          "predicted_new_30m": 28.8,
+          "predicted_new_60m": 52.0
+        },
+        {
+          "unit_id": "U3",
+          "estimated_burning_cells": 6,
+          "predicted_new_30m": 23.4,
+          "predicted_new_60m": 53.8
+        },
+        {
+          "unit_id": "U4",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 19.8,
+          "predicted_new_60m": 42.0
+        },
+        {
+          "unit_id": "U5",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 23.6,
+          "predicted_new_60m": 56.0
+        },
+        {
+          "unit_id": "U6",
+          "estimated_burning_cells": 22,
+          "predicted_new_30m": 59.4,
+          "predicted_new_60m": 102.4
+        },
+        {
+          "unit_id": "U7",
+          "estimated_burning_cells": 22,
+          "predicted_new_30m": 68.6,
+          "predicted_new_60m": 116.4
+        },
+        {
+          "unit_id": "U8",
+          "estimated_burning_cells": 6,
+          "predicted_new_30m": 22.0,
+          "predicted_new_60m": 51.6
+        },
+        {
+          "unit_id": "U9",
+          "estimated_burning_cells": 7,
+          "predicted_new_30m": 18.0,
+          "predicted_new_60m": 44.2
+        },
+        {
+          "unit_id": "U10",
+          "estimated_burning_cells": 12,
+          "predicted_new_30m": 56.4,
+          "predicted_new_60m": 116.4
+        },
+        {
+          "unit_id": "U11",
+          "estimated_burning_cells": 16,
+          "predicted_new_30m": 63.2,
+          "predicted_new_60m": 118.6
+        },
+        {
+          "unit_id": "U12",
+          "estimated_burning_cells": 6,
+          "predicted_new_30m": 19.6,
+          "predicted_new_60m": 40.2
+        },
+        {
+          "unit_id": "U13",
+          "estimated_burning_cells": 1,
+          "predicted_new_30m": 5.8,
+          "predicted_new_60m": 15.0
+        },
+        {
+          "unit_id": "U14",
+          "estimated_burning_cells": 6,
+          "predicted_new_30m": 28.0,
+          "predicted_new_60m": 55.0
+        },
+        {
+          "unit_id": "U15",
+          "estimated_burning_cells": 13,
+          "predicted_new_30m": 35.0,
+          "predicted_new_60m": 65.8
+        },
+        {
+          "unit_id": "U16",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 11.2,
+          "predicted_new_60m": 26.0
+        }
+      ]
+    }
+  },
+  {
+    "scenario_id": "BLIND02",
+    "cutoff_step": 18,
+    "forecast": {
+      "mode": "physics_only",
+      "agg_method": "noisy_or",
+      "n_runs": 5,
+      "execution_time_ms": 125.1,
+      "expected_affected_10m_ha": 210.2,
+      "expected_affected_30m_ha": 514.2,
+      "expected_affected_60m_ha": 1008.8,
+      "units": [
+        {
+          "unit_id": "U1",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 14.4,
+          "predicted_new_60m": 32.6
+        },
+        {
+          "unit_id": "U2",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 9.4,
+          "predicted_new_60m": 22.4
+        },
+        {
+          "unit_id": "U3",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 17.0,
+          "predicted_new_60m": 40.8
+        },
+        {
+          "unit_id": "U4",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 14.6,
+          "predicted_new_60m": 39.2
+        },
+        {
+          "unit_id": "U5",
+          "estimated_burning_cells": 7,
+          "predicted_new_30m": 46.4,
+          "predicted_new_60m": 97.0
+        },
+        {
+          "unit_id": "U6",
+          "estimated_burning_cells": 14,
+          "predicted_new_30m": 37.6,
+          "predicted_new_60m": 78.4
+        },
+        {
+          "unit_id": "U7",
+          "estimated_burning_cells": 14,
+          "predicted_new_30m": 47.4,
+          "predicted_new_60m": 105.4
+        },
+        {
+          "unit_id": "U8",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 6.8,
+          "predicted_new_60m": 15.8
+        },
+        {
+          "unit_id": "U9",
+          "estimated_burning_cells": 8,
+          "predicted_new_30m": 23.0,
+          "predicted_new_60m": 49.2
+        },
+        {
+          "unit_id": "U10",
+          "estimated_burning_cells": 18,
+          "predicted_new_30m": 62.6,
+          "predicted_new_60m": 115.6
+        },
+        {
+          "unit_id": "U11",
+          "estimated_burning_cells": 9,
+          "predicted_new_30m": 43.2,
+          "predicted_new_60m": 84.0
+        },
+        {
+          "unit_id": "U12",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 23.2,
+          "predicted_new_60m": 58.0
+        },
+        {
+          "unit_id": "U13",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 11.8,
+          "predicted_new_60m": 26.6
+        },
+        {
+          "unit_id": "U14",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 24.6,
+          "predicted_new_60m": 65.6
+        },
+        {
+          "unit_id": "U15",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 18.4,
+          "predicted_new_60m": 40.2
+        },
+        {
+          "unit_id": "U16",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 14.8,
+          "predicted_new_60m": 39.0
+        }
+      ]
+    }
+  },
+  {
+    "scenario_id": "BLIND02",
+    "cutoff_step": 30,
+    "forecast": {
+      "mode": "physics_only",
+      "agg_method": "noisy_or",
+      "n_runs": 5,
+      "execution_time_ms": 158.83,
+      "expected_affected_10m_ha": 271.6,
+      "expected_affected_30m_ha": 586.4,
+      "expected_affected_60m_ha": 1035.2,
+      "units": [
+        {
+          "unit_id": "U1",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 6.8,
+          "predicted_new_60m": 12.2
+        },
+        {
+          "unit_id": "U2",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 10.2,
+          "predicted_new_60m": 22.8
+        },
+        {
+          "unit_id": "U3",
+          "estimated_burning_cells": 4,
+          "predicted_new_30m": 15.6,
+          "predicted_new_60m": 35.0
+        },
+        {
+          "unit_id": "U4",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 13.0,
+          "predicted_new_60m": 29.2
+        },
+        {
+          "unit_id": "U5",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 7.4,
+          "predicted_new_60m": 12.8
+        },
+        {
+          "unit_id": "U6",
+          "estimated_burning_cells": 24,
+          "predicted_new_30m": 71.8,
+          "predicted_new_60m": 128.8
+        },
+        {
+          "unit_id": "U7",
+          "estimated_burning_cells": 26,
+          "predicted_new_30m": 69.6,
+          "predicted_new_60m": 120.6
+        },
+        {
+          "unit_id": "U8",
+          "estimated_burning_cells": 6,
+          "predicted_new_30m": 25.6,
+          "predicted_new_60m": 51.4
+        },
+        {
+          "unit_id": "U9",
+          "estimated_burning_cells": 2,
+          "predicted_new_30m": 9.2,
+          "predicted_new_60m": 25.2
+        },
+        {
+          "unit_id": "U10",
+          "estimated_burning_cells": 13,
+          "predicted_new_30m": 47.0,
+          "predicted_new_60m": 93.2
+        },
+        {
+          "unit_id": "U11",
+          "estimated_burning_cells": 24,
+          "predicted_new_30m": 64.8,
+          "predicted_new_60m": 117.6
+        },
+        {
+          "unit_id": "U12",
+          "estimated_burning_cells": 9,
+          "predicted_new_30m": 35.6,
+          "predicted_new_60m": 74.6
+        },
+        {
+          "unit_id": "U13",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 8.6,
+          "predicted_new_60m": 20.0
+        },
+        {
+          "unit_id": "U14",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 29.0,
+          "predicted_new_60m": 62.2
+        },
+        {
+          "unit_id": "U15",
+          "estimated_burning_cells": 5,
+          "predicted_new_30m": 21.2,
+          "predicted_new_60m": 63.4
+        },
+        {
+          "unit_id": "U16",
+          "estimated_burning_cells": 3,
+          "predicted_new_30m": 12.0,
+          "predicted_new_60m": 27.2
+        }
+      ]
+    }
+  }
+]

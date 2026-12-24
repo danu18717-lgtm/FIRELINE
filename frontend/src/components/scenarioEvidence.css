@@ -1,0 +1,22 @@
+.command .weather-strip,.command .evidence-heading {
+  display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;
+  padding:8px 0;color:#c8d3df;font-size:12px;
+}
+.command .weather-strip {border-top:1px solid #3b4148;margin-top:8px}
+.command .weather-strip strong,.command .evidence-heading strong {color:#f8fafc}
+.command .evidence-heading {justify-content:space-between}
+.command .evidence > details {background:#191c21;padding:10px 14px}
+.command .evidence > details > summary span {color:#a8b5c6;font-weight:400;font-size:12px}
+.command .evidence .bar {margin:12px 0}
+.command .evidence .curve {display:block;width:100%;max-height:210px;min-height:108px;background:#12161b;border-radius:6px}
+.command .curve text {fill:#bec8d5;font-size:11px}
+.command .evidence-table {overflow:auto}
+.command .evidence-table table {min-width:580px;font-variant-numeric:tabular-nums}
+.command .evidence-table th,.command .evidence-table td {text-align:right;white-space:nowrap;padding:8px}
+.command .evidence-table :is(td,th):first-child {text-align:left}
+.command .evidence-table tbody tr:hover {background:#222f39;transform:none}
+.command .evidence p {line-height:1.55}
+.command .evidence summary:focus-visible {outline:2px solid #7ebfff}
+
+.command .evidence .curve {margin-top:8px}
+.command .evidence .evidence-table table {width:100%;table-layout:auto}

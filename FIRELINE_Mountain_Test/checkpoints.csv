@@ -1,0 +1,2 @@
+scenario_id,cutoff_step,cutoff_minute,forecast_horizon_steps_1,forecast_horizon_steps_2
+CAL01,30,300,3,6

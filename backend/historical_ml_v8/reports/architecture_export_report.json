@@ -1,0 +1,48 @@
+{
+  "version": "FIRELINE_V8",
+  "architecture_export_completed": true,
+  "strict_checkpoint_loading_verified": true,
+  "exported_tensor_equality_verified": true,
+  "basic_inference_verified": true,
+  "v5_parameters": 1931617,
+  "v7_parameters": 2019649,
+  "total_parameters": 3951266,
+  "input_shape": [
+    19,
+    64,
+    64
+  ],
+  "output_shape": [
+    1,
+    64,
+    64
+  ],
+  "v5_weight": 0.65,
+  "v7_weight": 0.35,
+  "model_weights_modified": false,
+  "retraining_performed": false,
+  "full_prediction_parity_verified": false,
+  "standalone_preprocessing_ready": false,
+  "files": [
+    {
+      "path": "fireline/architectures.py",
+      "size_bytes": 4594,
+      "sha256": "94ef0e23700f1de2bb1e0cc832807686e9d46514dcbde7b083eade03c1579974"
+    },
+    {
+      "path": "fireline/__init__.py",
+      "size_bytes": 48,
+      "sha256": "346525aa53ed92a369240efbaed203620a20994e50ecfae87877c42bba71f0e3"
+    },
+    {
+      "path": "models/fireline_v5_weights.pt",
+      "size_bytes": 7768999,
+      "sha256": "a5948e48a28f39f338418612709ed1f74a04d054f4acd21282e5d6e374eddbd9"
+    },
+    {
+      "path": "models/fireline_v7_weights.pt",
+      "size_bytes": 8139715,
+      "sha256": "d0a523aac499cbe92abfb159ee6d900f6263277a8ba53fee5332ec9c7ac1a912"
+    }
+  ]
+}

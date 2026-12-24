@@ -1,0 +1,20 @@
+{
+  "version": "FIRELINE_V8",
+  "selected_method": "Isotonic Regression",
+  "selection_metric": "brier_score",
+  "raw_brier_score": 0.01491091334476635,
+  "selected_cv_brier_score": 0.010905490175128188,
+  "brier_improvement_pct": 26.862359649109248,
+  "cross_validation_folds": 5,
+  "cross_validation_group": "patch",
+  "validation_pixels": 7500385,
+  "validation_patches": 1870,
+  "total_validation_patches": 1877,
+  "valid_calibration_patches": 1870,
+  "excluded_empty_patches": 7,
+  "calibration_fitted": true,
+  "calibration_verified": false,
+  "test_data_used_for_calibration": false,
+  "model_weights_modified": false,
+  "thresholds_modified": false
+}

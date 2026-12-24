@@ -1,0 +1,14 @@
+{
+    "ignition_validation": {
+        "accuracy": 0.9294,
+        "f1": 0.0537,
+        "roc_auc": 0.779,
+        "brier_score": 0.0606
+    },
+    "propagation_validation": {
+        "accuracy": 0.9389,
+        "f1": 0.0049,
+        "roc_auc": 0.6788,
+        "brier_score": 0.0557
+    }
+}

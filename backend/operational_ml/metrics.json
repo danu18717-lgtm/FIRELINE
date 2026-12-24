@@ -1,0 +1,128 @@
+{
+  "selected_model": "LogisticRegression",
+  "leaderboard": [
+    {
+      "model": "AlwaysNegative",
+      "val": {
+        "accuracy": 0.8065,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "average_precision": 0.1935,
+        "roc_auc": 0.5,
+        "log_loss": 2.6727,
+        "brier_score": 0.19346,
+        "confusion_matrix": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 1405,
+          "fn": 337
+        }
+      }
+    },
+    {
+      "model": "ClassPrevalence",
+      "val": {
+        "accuracy": 0.8065,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "average_precision": 0.1935,
+        "roc_auc": 0.5,
+        "log_loss": 0.4912,
+        "brier_score": 0.15604,
+        "confusion_matrix": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 1405,
+          "fn": 337
+        }
+      }
+    },
+    {
+      "model": "LogisticRegression",
+      "val": {
+        "accuracy": 0.8467,
+        "balanced_accuracy": 0.6693,
+        "precision": 0.6882,
+        "recall": 0.3798,
+        "f1": 0.4895,
+        "average_precision": 0.5619,
+        "roc_auc": 0.8393,
+        "log_loss": 0.3645,
+        "brier_score": 0.1145,
+        "confusion_matrix": {
+          "tp": 128,
+          "fp": 58,
+          "tn": 1347,
+          "fn": 209
+        },
+        "train_s": 0.018,
+        "val_inf_ms": 2.78
+      }
+    },
+    {
+      "model": "RandomForest",
+      "val": {
+        "accuracy": 0.8398,
+        "balanced_accuracy": 0.647,
+        "precision": 0.6747,
+        "recall": 0.3323,
+        "f1": 0.4453,
+        "average_precision": 0.5468,
+        "roc_auc": 0.8349,
+        "log_loss": 0.3708,
+        "brier_score": 0.11638,
+        "confusion_matrix": {
+          "tp": 112,
+          "fp": 54,
+          "tn": 1351,
+          "fn": 225
+        },
+        "train_s": 0.326,
+        "val_inf_ms": 39.82
+      }
+    },
+    {
+      "model": "HistGradientBoosting",
+      "val": {
+        "accuracy": 0.8387,
+        "balanced_accuracy": 0.6632,
+        "precision": 0.6414,
+        "recall": 0.3769,
+        "f1": 0.4748,
+        "average_precision": 0.5222,
+        "roc_auc": 0.815,
+        "log_loss": 0.3867,
+        "brier_score": 0.12073,
+        "confusion_matrix": {
+          "tp": 127,
+          "fp": 71,
+          "tn": 1334,
+          "fn": 210
+        },
+        "train_s": 0.32,
+        "val_inf_ms": 7.62
+      }
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.8167,
+    "balanced_accuracy": 0.7515,
+    "precision": 0.5358,
+    "recall": 0.6427,
+    "f1": 0.5844,
+    "average_precision": 0.6155,
+    "roc_auc": 0.8455,
+    "log_loss": 0.3625,
+    "brier_score": 0.11349,
+    "confusion_matrix": {
+      "tp": 232,
+      "fp": 201,
+      "tn": 1238,
+      "fn": 129
+    }
+  }
+}

@@ -1,0 +1,3 @@
+dataset,raw_patches_verified,exact_preprocessing_parity,maximum_raw_difference,maximum_probability_difference,classification_mismatches,end_to_end_verified
+validation,32,True,0.0,0.0,0,True
+test,32,True,0.0,0.0,0,True

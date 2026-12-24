@@ -1,0 +1,17 @@
+{
+  "fuel_density": {
+    "marginal_val_ap_gain": 0.0878
+  },
+  "moisture": {
+    "marginal_val_ap_gain": 0.0224
+  },
+  "slope_deg": {
+    "marginal_val_ap_gain": 0.0916
+  },
+  "wind_toward_target_ms": {
+    "marginal_val_ap_gain": 0.1078
+  },
+  "distance_m": {
+    "marginal_val_ap_gain": 0.005
+  }
+}

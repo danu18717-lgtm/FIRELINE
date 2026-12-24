@@ -1,0 +1,72 @@
+{
+  "version": "FIRELINE_V8",
+  "inference_module_created": true,
+  "standalone_import_verified": true,
+  "model_loading_verified": true,
+  "artifact_integrity_verified": true,
+  "ensemble_calculation_verified": true,
+  "calibration_application_verified": true,
+  "operating_modes_verified": true,
+  "invalid_input_handling_verified": true,
+  "sample_patches": 16,
+  "inference_device": "cuda:0",
+  "input_shape": [
+    16,
+    19,
+    64,
+    64
+  ],
+  "output_shape": [
+    16,
+    1,
+    64,
+    64
+  ],
+  "maximum_ensemble_difference": 0.0,
+  "sample_inference_seconds": 0.07160139083862305,
+  "operating_modes": [
+    {
+      "mode": "Balanced",
+      "threshold": 0.4026207029819488,
+      "predicted_fire_pixels": 323,
+      "verified": true
+    },
+    {
+      "mode": "Recall 50%",
+      "threshold": 0.1693418622016906,
+      "predicted_fire_pixels": 517,
+      "verified": true
+    },
+    {
+      "mode": "Recall 60%",
+      "threshold": 0.0574886351823806,
+      "predicted_fire_pixels": 834,
+      "verified": true
+    },
+    {
+      "mode": "Recall 70%",
+      "threshold": 0.0224016159772872,
+      "predicted_fire_pixels": 1498,
+      "verified": true
+    },
+    {
+      "mode": "Recall 80%",
+      "threshold": 0.0075747529044747,
+      "predicted_fire_pixels": 2846,
+      "verified": true
+    },
+    {
+      "mode": "High Confidence",
+      "threshold": 0.9428120255470276,
+      "predicted_fire_pixels": 78,
+      "verified": true
+    }
+  ],
+  "model_weights_modified": false,
+  "calibrator_refitted": false,
+  "thresholds_modified": false,
+  "full_prediction_parity_verified": false,
+  "raw_input_end_to_end_verified": false,
+  "cpu_inference_verified": false,
+  "inference_module_sha256": "dc393b65566f8e1db7c966161091b49785f9ea5acef4ab4fe29716ed515fa454"
+}

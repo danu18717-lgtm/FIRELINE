@@ -1,0 +1,135 @@
+{
+  "model_name": "FIRELINE V8",
+  "architecture": "Weighted U-Net Ensemble",
+  "model_status": "research_model_frozen",
+  "task": "next_day_fire_presence",
+  "selection_split": "validation",
+  "selection_metric": "average_precision",
+  "input_channels": 19,
+  "input_shape": [
+    19,
+    64,
+    64
+  ],
+  "output_shape": [
+    1,
+    64,
+    64
+  ],
+  "spatial_resolution_m": 1000,
+  "prediction_horizon_hours": 24,
+  "v5_weight": 0.65,
+  "v7_weight": 0.35,
+  "total_parameters": 3951266,
+  "default_operating_mode": "Balanced",
+  "default_threshold": 0.40262070298194885,
+  "operating_thresholds": {
+    "Balanced": 0.4026207029819488,
+    "Recall 50%": 0.1693418622016906,
+    "Recall 60%": 0.0574886351823806,
+    "Recall 70%": 0.0224016159772872,
+    "Recall 80%": 0.0075747529044747,
+    "High Confidence": 0.9428120255470276
+  },
+  "dataset": {
+    "training_patches": 14979,
+    "validation_patches": 1877,
+    "test_patches": 1689,
+    "total_patches": 18545,
+    "test_valid_pixels": 6727699,
+    "test_positive_pixels": 84331
+  },
+  "validation_metrics": {
+    "mode": "Balanced",
+    "objective": "Maximum F1",
+    "threshold": 0.40262070298194885,
+    "accuracy": 0.9806065955280963,
+    "precision": 0.3337702629333747,
+    "recall": 0.4194494804764411,
+    "f1": 0.37173683937734314,
+    "iou": 0.22830267758142297,
+    "false_positive_rate": 0.011611168793495247,
+    "tp": 43033,
+    "tn": 7311894,
+    "fp": 85897,
+    "fn": 59561,
+    "average_precision": 0.31975475292346167,
+    "roc_auc": 0.9373714920820233,
+    "brier_score": 0.014910921454429626
+  },
+  "independent_test_metrics": {
+    "accuracy": 0.9803322057065871,
+    "average_precision": 0.3728893363188143,
+    "roc_auc": 0.9452870580270201,
+    "precision": 0.3295517510833274,
+    "recall": 0.5501061294186005,
+    "f1": 0.4121794216818228,
+    "iou": 0.25958815958815956,
+    "brier_score": 0.014618829535935516,
+    "false_positive_rate": 0.01420649887225877,
+    "threshold": 0.40262070298194885,
+    "tp": 46391,
+    "tn": 6548989,
+    "fp": 94379,
+    "fn": 37940
+  },
+  "improvements": {
+    "ap_vs_persistence_multiplier": 3.4997321686326797,
+    "ap_vs_persistence_pp": 26.63413725457752,
+    "recall_vs_persistence_pp": 27.73357365618812,
+    "additional_fire_pixels_detected": 23388,
+    "additional_false_positives": 52983,
+    "ap_vs_v5_pp": 1.440951699446702,
+    "ap_vs_v7_pp": 0.9523379701677825,
+    "f1_vs_persistence_pp": 10.285379806856392
+  },
+  "independent_test_completed": true,
+  "test_threshold_tuning": false,
+  "test_weight_tuning": false,
+  "probability_calibrated": false,
+  "standalone_inference_ready": false,
+  "backend_integration_completed": false,
+  "supports_100m_10min_prediction": false,
+  "supports_unconditional_ignition_prediction": false,
+  "limitations": [
+    "Severe fire versus non-fire class imbalance",
+    "Accuracy alone is not a sufficient metric",
+    "Prediction scores are not calibrated probabilities",
+    "Historical next-day fire presence prediction only",
+    "Not validated for operational 100m/10min simulation",
+    "High sensitivity modes increase false positives",
+    "Further model selection requires fresh holdout data"
+  ],
+  "frozen_artifacts": [
+    {
+      "path": "preprocessing_config.json",
+      "size_bytes": 6383,
+      "sha256": "d1cf5d9ed96c69fb3753f75aa4b20dcbb96596a591fee344f614c517e0bb7d66"
+    },
+    {
+      "path": "models_v5/fireline_unet_best.pt",
+      "size_bytes": 23281310,
+      "sha256": "a8540ccbebe6d4836189e9a3f653b8af2d8e11c88170830be1eee86c06182faf"
+    },
+    {
+      "path": "models_v7/fireline_v7_best.pt",
+      "size_bytes": 24374023,
+      "sha256": "42c6910b458db2f6b04535acf05274bff81011ca51f339615376506291dafc0e"
+    },
+    {
+      "path": "models_v8/optimization_summary.json",
+      "size_bytes": 3422,
+      "sha256": "fbb3dc9a134a6977ab8b9417046ddb335ec9185f6a699d323710cbe619d4196d"
+    },
+    {
+      "path": "models_v8/operating_thresholds.csv",
+      "size_bytes": 1201,
+      "sha256": "158443da6f67310eba400e57c9b554c6519f955214c85f81b1f854568cc9b72a"
+    },
+    {
+      "path": "FIRELINE_V8_Ensemble.zip",
+      "size_bytes": 14726993,
+      "sha256": "5047c69cfa118e51e8cb564a2861a2b45be4543eb9aaba7f288562ea673c96fc"
+    }
+  ]
+}

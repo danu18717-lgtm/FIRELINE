@@ -1,0 +1,309 @@
+{
+  "dataset": "organizer_dataset",
+  "scenario": "CAL01",
+  "checkpoint": 30,
+  "mode": "operational_ml",
+  "minutes": 60,
+  "runs": [
+    {
+      "strategy": "none",
+      "seed": 42,
+      "affected": 1476,
+      "active": 583,
+      "burned_out": 893,
+      "series": [
+        143,
+        328,
+        537,
+        802,
+        1057,
+        1278,
+        1476
+      ],
+      "suppressed": 0,
+      "contained": null,
+      "capacity": 0,
+      "travel_m": 0.0
+    },
+    {
+      "strategy": "nearest_greedy",
+      "seed": 42,
+      "affected": 1440,
+      "active": 577,
+      "burned_out": 855,
+      "series": [
+        143,
+        326,
+        557,
+        791,
+        1007,
+        1232,
+        1440
+      ],
+      "suppressed": 8,
+      "contained": null,
+      "capacity": 8.0,
+      "travel_m": 8052.7
+    },
+    {
+      "strategy": "priority_greedy",
+      "seed": 42,
+      "affected": 1467,
+      "active": 570,
+      "burned_out": 891,
+      "series": [
+        143,
+        328,
+        537,
+        802,
+        1038,
+        1272,
+        1467
+      ],
+      "suppressed": 6,
+      "contained": null,
+      "capacity": 6.0,
+      "travel_m": 18409.5
+    },
+    {
+      "strategy": "improved_optimized",
+      "seed": 42,
+      "affected": 1448,
+      "active": 560,
+      "burned_out": 881,
+      "series": [
+        143,
+        328,
+        548,
+        793,
+        1021,
+        1236,
+        1448
+      ],
+      "suppressed": 7,
+      "contained": null,
+      "capacity": 7.0,
+      "travel_m": 15143.9
+    },
+    {
+      "strategy": "frontline",
+      "seed": 42,
+      "affected": 1455,
+      "active": 554,
+      "burned_out": 893,
+      "series": [
+        143,
+        326,
+        549,
+        800,
+        1047,
+        1274,
+        1455
+      ],
+      "suppressed": 8,
+      "contained": null,
+      "capacity": 8.0,
+      "travel_m": 8142.6
+    },
+    {
+      "strategy": "none",
+      "seed": 43,
+      "affected": 1554,
+      "active": 657,
+      "burned_out": 897,
+      "series": [
+        143,
+        334,
+        569,
+        840,
+        1087,
+        1328,
+        1554
+      ],
+      "suppressed": 0,
+      "contained": null,
+      "capacity": 0,
+      "travel_m": 0.0
+    },
+    {
+      "strategy": "nearest_greedy",
+      "seed": 43,
+      "affected": 1471,
+      "active": 597,
+      "burned_out": 866,
+      "series": [
+        143,
+        330,
+        553,
+        810,
+        1059,
+        1281,
+        1471
+      ],
+      "suppressed": 8,
+      "contained": null,
+      "capacity": 8.0,
+      "travel_m": 9259.8
+    },
+    {
+      "strategy": "priority_greedy",
+      "seed": 43,
+      "affected": 1521,
+      "active": 612,
+      "burned_out": 904,
+      "series": [
+        143,
+        334,
+        569,
+        839,
+        1084,
+        1316,
+        1521
+      ],
+      "suppressed": 5,
+      "contained": null,
+      "capacity": 5.0,
+      "travel_m": 16505.4
+    },
+    {
+      "strategy": "improved_optimized",
+      "seed": 43,
+      "affected": 1526,
+      "active": 629,
+      "burned_out": 890,
+      "series": [
+        143,
+        334,
+        567,
+        825,
+        1059,
+        1310,
+        1526
+      ],
+      "suppressed": 7,
+      "contained": null,
+      "capacity": 7.0,
+      "travel_m": 15426.7
+    },
+    {
+      "strategy": "frontline",
+      "seed": 43,
+      "affected": 1481,
+      "active": 617,
+      "burned_out": 856,
+      "series": [
+        143,
+        330,
+        545,
+        805,
+        1034,
+        1268,
+        1481
+      ],
+      "suppressed": 8,
+      "contained": null,
+      "capacity": 8.0,
+      "travel_m": 8901.2
+    },
+    {
+      "strategy": "none",
+      "seed": 44,
+      "affected": 1677,
+      "active": 681,
+      "burned_out": 996,
+      "series": [
+        143,
+        347,
+        601,
+        884,
+        1161,
+        1429,
+        1677
+      ],
+      "suppressed": 0,
+      "contained": null,
+      "capacity": 0,
+      "travel_m": 0.0
+    },
+    {
+      "strategy": "nearest_greedy",
+      "seed": 44,
+      "affected": 1528,
+      "active": 614,
+      "burned_out": 906,
+      "series": [
+        143,
+        343,
+        567,
+        824,
+        1070,
+        1301,
+        1528
+      ],
+      "suppressed": 8,
+      "contained": null,
+      "capacity": 8.0,
+      "travel_m": 8435.5
+    },
+    {
+      "strategy": "priority_greedy",
+      "seed": 44,
+      "affected": 1689,
+      "active": 694,
+      "burned_out": 991,
+      "series": [
+        143,
+        347,
+        601,
+        884,
+        1158,
+        1429,
+        1689
+      ],
+      "suppressed": 4,
+      "contained": null,
+      "capacity": 4.0,
+      "travel_m": 21972.3
+    },
+    {
+      "strategy": "improved_optimized",
+      "seed": 44,
+      "affected": 1558,
+      "active": 599,
+      "burned_out": 952,
+      "series": [
+        143,
+        347,
+        600,
+        861,
+        1100,
+        1338,
+        1558
+      ],
+      "suppressed": 7,
+      "contained": null,
+      "capacity": 7.0,
+      "travel_m": 14802.4
+    },
+    {
+      "strategy": "frontline",
+      "seed": 44,
+      "affected": 1534,
+      "active": 617,
+      "burned_out": 909,
+      "series": [
+        143,
+        343,
+        563,
+        823,
+        1067,
+        1303,
+        1534
+      ],
+      "suppressed": 8,
+      "contained": null,
+      "capacity": 8.0,
+      "travel_m": 8984.1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "features": [
+    "fuel_density",
+    "moisture",
+    "slope_deg",
+    "wind_toward_target_ms",
+    "distance_m"
+  ],
+  "target": "ignited_next_step"
+}

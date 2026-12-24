@@ -1,0 +1,34 @@
+{
+  "grid_shape": [
+    64,
+    64
+  ],
+  "cell_size_m": 100,
+  "step_minutes": 10,
+  "source": "uploaded synthetic generator outputs; no historical observations",
+  "splits": {
+    "S1": "train",
+    "S2": "train",
+    "S4": "train",
+    "S3": "validation",
+    "S5": "test"
+  },
+  "ignition_rows": 19936,
+  "spread_rows": 97910,
+  "state_codes": {
+    "0": "not ignited (includes barriers)",
+    "1": "burning",
+    "2": "burned out"
+  },
+  "ignition_target": "ignition",
+  "spread_target": "spread_next_10min",
+  "weather_wrap": "original generator repeats 144-step weather cyclically",
+  "limitations": [
+    "single terrain shared across splits",
+    "synthetic labels only",
+    "no suppression outcome labels",
+    "official schema unknown",
+    "test ignition positives scarce",
+    "original generator treats settlements as nonfuel"
+  ]
+}

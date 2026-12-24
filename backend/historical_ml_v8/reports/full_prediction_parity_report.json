@@ -1,0 +1,74 @@
+{
+  "version": "FIRELINE_V8",
+  "full_prediction_parity_verified": true,
+  "raw_input_end_to_end_verified": true,
+  "inference_device": "cuda:0",
+  "validation_patches_verified": 1877,
+  "test_patches_verified": 1689,
+  "total_patches_verified": 3566,
+  "total_valid_pixels_verified": 14228084,
+  "raw_input_patches_verified": 64,
+  "raw_prediction_tolerance": 1e-06,
+  "calibration_tolerance": 1e-05,
+  "all_six_operating_modes_preserved": true,
+  "model_weights_modified": false,
+  "calibrator_refitted": false,
+  "thresholds_modified": false,
+  "normalization_refitted": false,
+  "dataset_results": [
+    {
+      "dataset": "validation",
+      "patches": 1877,
+      "valid_pixels": 7500385,
+      "maximum_raw_difference": 0.0,
+      "mean_raw_difference": 0.0,
+      "exact_raw_mismatches": 0,
+      "raw_tolerance_mismatches": 0,
+      "maximum_calibration_difference": 0.0,
+      "average_precision": 0.31975475292346167,
+      "roc_auc": 0.9373714920820233,
+      "calibrated_brier_score": 0.010895942036885396,
+      "all_operating_modes_preserved": true,
+      "parity_verified": true,
+      "execution_seconds": 16.33130431175232
+    },
+    {
+      "dataset": "test",
+      "patches": 1689,
+      "valid_pixels": 6727699,
+      "maximum_raw_difference": 0.0,
+      "mean_raw_difference": 0.0,
+      "exact_raw_mismatches": 0,
+      "raw_tolerance_mismatches": 0,
+      "maximum_calibration_difference": 0.0,
+      "average_precision": 0.3728893363188143,
+      "roc_auc": 0.9452870580270201,
+      "calibrated_brier_score": 0.009510500100536843,
+      "all_operating_modes_preserved": true,
+      "parity_verified": true,
+      "execution_seconds": 14.62899112701416
+    }
+  ],
+  "raw_input_results": [
+    {
+      "dataset": "validation",
+      "raw_patches_verified": 32,
+      "exact_preprocessing_parity": true,
+      "maximum_raw_difference": 0.0,
+      "maximum_probability_difference": 0.0,
+      "classification_mismatches": 0,
+      "end_to_end_verified": true
+    },
+    {
+      "dataset": "test",
+      "raw_patches_verified": 32,
+      "exact_preprocessing_parity": true,
+      "maximum_raw_difference": 0.0,
+      "maximum_probability_difference": 0.0,
+      "classification_mismatches": 0,
+      "end_to_end_verified": true
+    }
+  ],
+  "cpu_compatibility_verified": false,
+  "fresh_external_validation_completed": false
+}

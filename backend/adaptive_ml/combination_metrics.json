@@ -1,0 +1,188 @@
+{
+  "fuel_density": {
+    "n_features": 1,
+    "val_ap": 0.3055,
+    "val_roc_auc": 0.6746,
+    "val_brier": 0.15009
+  },
+  "moisture": {
+    "n_features": 1,
+    "val_ap": 0.2665,
+    "val_roc_auc": 0.6184,
+    "val_brier": 0.15315
+  },
+  "slope_deg": {
+    "n_features": 1,
+    "val_ap": 0.3089,
+    "val_roc_auc": 0.6842,
+    "val_brier": 0.14648
+  },
+  "wind_toward_target_ms": {
+    "n_features": 1,
+    "val_ap": 0.298,
+    "val_roc_auc": 0.6514,
+    "val_brier": 0.15049
+  },
+  "distance_m": {
+    "n_features": 1,
+    "val_ap": 0.2086,
+    "val_roc_auc": 0.5425,
+    "val_brier": 0.15583
+  },
+  "fuel_density,moisture": {
+    "n_features": 2,
+    "val_ap": 0.3298,
+    "val_roc_auc": 0.6866,
+    "val_brier": 0.14852
+  },
+  "fuel_density,slope_deg": {
+    "n_features": 2,
+    "val_ap": 0.3937,
+    "val_roc_auc": 0.7331,
+    "val_brier": 0.1394
+  },
+  "fuel_density,wind_toward_target_ms": {
+    "n_features": 2,
+    "val_ap": 0.3988,
+    "val_roc_auc": 0.7356,
+    "val_brier": 0.13913
+  },
+  "fuel_density,distance_m": {
+    "n_features": 2,
+    "val_ap": 0.3126,
+    "val_roc_auc": 0.6794,
+    "val_brier": 0.14848
+  },
+  "moisture,slope_deg": {
+    "n_features": 2,
+    "val_ap": 0.3466,
+    "val_roc_auc": 0.7016,
+    "val_brier": 0.14436
+  },
+  "moisture,wind_toward_target_ms": {
+    "n_features": 2,
+    "val_ap": 0.3375,
+    "val_roc_auc": 0.6816,
+    "val_brier": 0.14749
+  },
+  "moisture,distance_m": {
+    "n_features": 2,
+    "val_ap": 0.2702,
+    "val_roc_auc": 0.6227,
+    "val_brier": 0.15259
+  },
+  "slope_deg,wind_toward_target_ms": {
+    "n_features": 2,
+    "val_ap": 0.394,
+    "val_roc_auc": 0.7318,
+    "val_brier": 0.13877
+  },
+  "slope_deg,distance_m": {
+    "n_features": 2,
+    "val_ap": 0.3049,
+    "val_roc_auc": 0.6835,
+    "val_brier": 0.14666
+  },
+  "wind_toward_target_ms,distance_m": {
+    "n_features": 2,
+    "val_ap": 0.3125,
+    "val_roc_auc": 0.663,
+    "val_brier": 0.14926
+  },
+  "fuel_density,moisture,slope_deg": {
+    "n_features": 3,
+    "val_ap": 0.4083,
+    "val_roc_auc": 0.7558,
+    "val_brier": 0.13738
+  },
+  "fuel_density,moisture,wind_toward_target_ms": {
+    "n_features": 3,
+    "val_ap": 0.4077,
+    "val_roc_auc": 0.7524,
+    "val_brier": 0.13756
+  },
+  "fuel_density,moisture,distance_m": {
+    "n_features": 3,
+    "val_ap": 0.3332,
+    "val_roc_auc": 0.6941,
+    "val_brier": 0.14744
+  },
+  "fuel_density,slope_deg,wind_toward_target_ms": {
+    "n_features": 3,
+    "val_ap": 0.49,
+    "val_roc_auc": 0.786,
+    "val_brier": 0.12805
+  },
+  "fuel_density,slope_deg,distance_m": {
+    "n_features": 3,
+    "val_ap": 0.3974,
+    "val_roc_auc": 0.7373,
+    "val_brier": 0.13937
+  },
+  "fuel_density,wind_toward_target_ms,distance_m": {
+    "n_features": 3,
+    "val_ap": 0.4071,
+    "val_roc_auc": 0.7408,
+    "val_brier": 0.13902
+  },
+  "moisture,slope_deg,wind_toward_target_ms": {
+    "n_features": 3,
+    "val_ap": 0.4266,
+    "val_roc_auc": 0.7471,
+    "val_brier": 0.13579
+  },
+  "moisture,slope_deg,distance_m": {
+    "n_features": 3,
+    "val_ap": 0.3461,
+    "val_roc_auc": 0.7052,
+    "val_brier": 0.14415
+  },
+  "moisture,wind_toward_target_ms,distance_m": {
+    "n_features": 3,
+    "val_ap": 0.3406,
+    "val_roc_auc": 0.6856,
+    "val_brier": 0.14651
+  },
+  "slope_deg,wind_toward_target_ms,distance_m": {
+    "n_features": 3,
+    "val_ap": 0.4015,
+    "val_roc_auc": 0.7369,
+    "val_brier": 0.13826
+  },
+  "fuel_density,moisture,slope_deg,wind_toward_target_ms": {
+    "n_features": 4,
+    "val_ap": 0.5092,
+    "val_roc_auc": 0.8086,
+    "val_brier": 0.12363
+  },
+  "fuel_density,moisture,slope_deg,distance_m": {
+    "n_features": 4,
+    "val_ap": 0.4064,
+    "val_roc_auc": 0.7594,
+    "val_brier": 0.13707
+  },
+  "fuel_density,moisture,wind_toward_target_ms,distance_m": {
+    "n_features": 4,
+    "val_ap": 0.4226,
+    "val_roc_auc": 0.7586,
+    "val_brier": 0.13603
+  },
+  "fuel_density,slope_deg,wind_toward_target_ms,distance_m": {
+    "n_features": 4,
+    "val_ap": 0.4918,
+    "val_roc_auc": 0.7892,
+    "val_brier": 0.1284
+  },
+  "moisture,slope_deg,wind_toward_target_ms,distance_m": {
+    "n_features": 4,
+    "val_ap": 0.4264,
+    "val_roc_auc": 0.7513,
+    "val_brier": 0.13544
+  },
+  "fuel_density,moisture,slope_deg,wind_toward_target_ms,distance_m": {
+    "n_features": 5,
+    "val_ap": 0.5142,
+    "val_roc_auc": 0.8121,
+    "val_brier": 0.12252
+  }
+}

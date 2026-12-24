@@ -1,0 +1,3 @@
+dataset,patches,valid_pixels,maximum_raw_difference,mean_raw_difference,exact_raw_mismatches,raw_tolerance_mismatches,maximum_calibration_difference,average_precision,roc_auc,calibrated_brier_score,all_operating_modes_preserved,parity_verified,execution_seconds
+validation,1877,7500385,0.0,0.0,0,0,0.0,0.31975475292346167,0.9373714920820233,0.010895942036885396,True,True,16.33130431175232
+test,1689,6727699,0.0,0.0,0,0,0.0,0.3728893363188143,0.9452870580270201,0.009510500100536843,True,True,14.62899112701416

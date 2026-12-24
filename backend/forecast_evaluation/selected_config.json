@@ -1,0 +1,10 @@
+{
+  "track": "operational",
+  "mode": "physics_only",
+  "agg_method": "noisy_or",
+  "mean_ap_30m": 0.0512,
+  "mean_f1_30m": 0.0896,
+  "mean_ap_60m": 0.0962,
+  "mean_f1_60m": 0.1555,
+  "mean_latency_ms": 195.6
+}

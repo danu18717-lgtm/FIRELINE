@@ -1,0 +1,261 @@
+.command #regions {
+  padding: 12px;
+  min-width: 0;
+}
+.intel {
+  font-size: 12px;
+  min-width: 0;
+}
+.intel-title,
+.intel article > div,
+.intel-options,
+.intel-tabs,
+.intel .brief {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.intel .brief {
+  margin: 4px 0 10px;
+  color: #ccc;
+}
+.intel .critical,
+.intel .hotlink {
+  color: #ff8076;
+}
+.intel .high,
+.intel .risk {
+  color: #ffab67;
+}
+.intel .moderate {
+  color: #ffd16a;
+}
+.intel .low {
+  color: #6ad8a2;
+}
+.intel .quiet {
+  color: #b5b5b5;
+}
+.command .intel button {
+  font-size: 12px;
+  min-height: 25px;
+  padding: 4px 7px;
+  gap: 5px;
+}
+.command .intel .hotlink,
+.command .intel .source {
+  background: transparent;
+  border: 0;
+  padding: 0 3px;
+  min-height: 20px;
+  display: inline-flex;
+}
+.command .intel .source {
+  color: #fcb177;
+  text-decoration: underline;
+}
+.command .intel-tabs {
+  gap: 4px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #414141;
+}
+.command .intel-tabs button {
+  flex: 1 0 auto;
+  justify-content: center;
+}
+.command .intel-tabs b {
+  font-weight: 500;
+  color: #c6c6c6;
+}
+.command .intel button[aria-pressed="true"],
+.command .intel .chosen {
+  border-color: #e27831;
+  background: #3d2b1e;
+  color: #ffb27c;
+}
+.command .intel-options {
+  margin-top: 8px;
+}
+.command .intel-options label {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.command .intel-options input {
+  margin: 0;
+  accent-color: #f97316;
+}
+.intel-list {
+  margin-top: 8px;
+  max-height: clamp(310px, 37vh, 520px);
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+}
+.command .intel article {
+  padding: 9px;
+  border: 1px solid #393939;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  background: #1b1b1b;
+}
+.command .intel article.chosen {
+  border-color: #f97316;
+}
+.command .intel article > div > span:last-child {
+  margin-left: auto;
+}
+.command .intel article p {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+.command .intel article details {
+  padding: 4px 0 0;
+  border: 0;
+  background: none;
+  margin: 0;
+  color: #ccc;
+}
+.command .intel .zone {
+  font-weight: 700;
+  color: #ffb36d;
+}
+.command .intel button:focus-visible {
+  outline: 2px solid #ffb36d;
+}
+.command #regions .intel .caution {
+  color: #ffd16a;
+}
+@media (max-width: 600px) {
+  .command .intel-tabs button {
+    flex: 1 0 45%;
+  }
+  .intel-list {
+    max-height: 390px;
+  }
+}
+
+
+.terrain-3d-container { isolation:isolate; position:relative }
+.forest-labels {position:absolute; inset:0; pointer-events:none; z-index:2}
+.forest-labels .forest-unit {position:absolute; top:0; left:0; pointer-events:auto; visibility:hidden}
+.terrain-3d-container button.forest-unit {
+  display:block; padding:3px 8px; min-height:24px; border-radius:6px;
+  font:700 13px/1.25 system-ui; color:white; cursor:pointer;
+  background:#0d1826ed; border:1px solid #aabaca; box-shadow:0 2px 6px #0009;
+}
+.terrain-3d-container button.forest-unit:hover,
+.terrain-3d-container button.forest-unit[data-role=source] { background:#075d75; border-color:#78ecff }
+.terrain-3d-container button.forest-unit[data-role=target] { background:#754415; border-color:#ffbf70 }
+.command #regions {padding:16px; background:#181a1e; border-color:#33383e}
+.command .intel {font-size:13px; line-height:1.45; color:#e6e9ef}
+.command .intel-title h2 {font-size:17px; margin-bottom:0}
+.command .intel-title > span {border:1px solid currentColor; border-radius:20px; padding:2px 9px; font-size:12px}
+.command .intel .brief {display:grid; grid-template-columns:repeat(5,1fr); gap:3px; margin:12px 0 16px; padding:10px 2px; background:#22262c; border-radius:9px}
+.command .intel .brief button:hover {background:#364253}
+.command .intel .brief button {display:block; min-width:0; padding:3px 0; border:0; background:transparent; text-align:center; color:#b7c0ce; font-size:11px; line-height:1.3}
+.command .intel .brief b {display:block; color:#f1f5fb; font-size:19px; font-weight:650; margin-bottom:2px}
+.command .intel .brief .critical b {color:#ff8880}
+.command .intel .brief .high b {color:#ffb669}
+.unit-guide {display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap}
+.unit-guide span,.command .intel .map-help {color:#aeb8c6; font-size:12px}
+.unit-map {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:5px; margin-top:8px}
+.command .intel .unit-map button {
+  justify-content:space-between; padding:7px; border:1px solid #424953; border-radius:6px;
+  gap:3px; background:#272c33; color:#d5dbe3; font-variant-numeric:tabular-nums;
+}
+.unit-map button strong {font-size:13px}
+.unit-map button span {font-size:11px}
+.command .intel .unit-map [data-state=fire] {background:#3b2428; color:#ffaaa4; border-color:#753e41}
+.command .intel .unit-map [data-state=incoming] {background:#402f1e; color:#ffc278; border-color:#8a5728}
+.command .intel .unit-map button {position:relative; overflow:hidden}
+.command .intel .unit-map button span {text-align:right}
+.command .intel .unit-map button small {display:block; font-size:11px; color:#efc2a3}
+.unit-map .burn-extent {position:absolute; bottom:0; left:0; min-width:1px; height:3px; background:#e3a377; pointer-events:none}
+.command .intel .unit-map [data-state=burned] {background:#392e29; color:#efc2a3; border-color:#84634f}
+.command .intel .unit-map [data-state=suppressed] {background:#213343; color:#a7d9ff; border-color:#416986}
+.command .intel .unit-map [data-incoming=true] small {display:block; color:#ffc278; font-size:10px}
+.command .intel .unit-map [data-state=quiet] {background:#1b302b; color:#94d8b9; border-color:#305a4d}
+.command .intel .unit-map button:hover {filter:brightness(1.35)}
+.command .intel .unit-map button[aria-pressed=true] {outline:2px solid #73dcff; outline-offset:-2px}
+.command .intel .unit-map button[data-target=true] {outline:2px solid #ffb459; outline-offset:-2px}
+.command .intel .focus-card {padding:10px; border-left:3px solid #62d8ff; background:#1d303b; margin-top:10px; border-radius:4px}
+.command .intel .close-focus {float:right; border:0; background:transparent; color:white}
+.command .intel-options {margin-top:12px; padding-top:10px; border-top:1px solid #363b43}
+.command .intel-options button {border-radius:5px; padding:5px 8px}
+.command .intel-section {border:0; border-top:1px solid #363b43; margin:9px 0 0; padding:0; background:transparent}
+.command .intel-section > summary {list-style:none; display:flex; align-items:center; gap:7px; padding:11px 0; font-size:14px; color:#e8edf6}
+.command .intel-section > summary::-webkit-details-marker {display:none}
+.command .intel-section > summary b {margin-left:auto; padding:1px 7px; border-radius:6px; background:#30353e; color:#f5f5f5; font-size:12px}
+.command .intel-section > summary::after {content:""; width:6px; height:6px; border-right:2px solid #a9b2c1; border-bottom:2px solid #a9b2c1; transform:rotate(-45deg); margin:0 4px}
+.command .intel-section[open] > summary::after {transform:rotate(45deg)}
+.command .intel-section[data-section="0"] > summary svg {color:#ff857c}
+.command .intel-section[data-section="1"] > summary svg {color:#ffb15f}
+.command .intel-section[data-section="2"] > summary svg {color:#89ceff}
+.command .intel-section .intel-list {margin:0;max-height:clamp(145px,19vh,225px);overflow-wrap:anywhere;scrollbar-color:#657080 transparent}
+.command .intel-section:nth-last-child(-n+2) .intel-list {max-height:32vh}
+.command .intel-section article {padding:8px 10px; background:#22262c; border-color:#343a43}
+.command .intel-section article > div {margin:0}
+.command .intel-section article p {line-height:1.45;margin-top:4px}
+.command .intel-section article summary {font-weight:400; color:#abbaca; font-size:12px}
+.command .intel-section .intel-list > p {margin:2px 0 6px}
+.command .intel .zone {background:#343b46; border:none; color:#f1f4fa; display:inline-flex}
+/* The forest alone sets the desktop row height. */
+.command .workspace > section:first-child {align-self:start}
+.command .workspace #regions {
+  contain:size;
+  min-height:0;
+  align-self:stretch;
+  display:grid;
+  grid-template-rows:minmax(0,1fr);
+  grid-template-columns:minmax(0,1fr);
+}
+.command .intel {
+  display:flex;
+  flex-direction:column;
+  min-height:0;
+}
+.intel-overview {flex:none}
+.command .intel-scroll {
+  min-height:0;
+  flex:1;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:#687688 transparent;
+  scrollbar-gutter:stable;
+  padding-right:6px;
+  margin-top:10px;
+  border-top:1px solid #363b43;
+}
+.command .intel-scroll:focus-visible {outline:1px solid #73dcff; outline-offset:2px}
+.command .intel-scroll .intel-options {margin:0; padding:9px 0 2px; border:0}
+.command .intel-scroll .intel-section .intel-list {overflow:visible; max-height:none}
+.intel-list[data-limited=true] > article:nth-of-type(n+3) {display:none}
+.command .intel .intel-more {background:none; border:0; padding:3px 0; color:#96cfff}
+.command .intel .intel-more:hover {text-decoration:underline}
+.command .intel-section > summary {padding:8px 0}
+.command .intel .brief {margin:9px 0 11px; padding:5px 2px}
+.command .intel .unit-map button {padding:5px 7px}
+@media(max-width:1080px) {
+  .command .workspace #regions {height:clamp(500px,78dvh,720px)}
+}
+@media(max-height:640px), (max-width:540px) {
+  .command .intel {overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin}
+  .command .intel-scroll {overflow:visible; flex:none; padding:0}
+}
+.command .terrain-3d-container {height:clamp(425px,61vh,760px)}
+@media(max-width:1080px) {
+  .command .workspace > section:first-child {position:static}
+  .command .terrain-3d-container {height:clamp(310px,66vw,550px)}
+}
+@media(max-width:540px) {
+  .command #regions {padding:10px}
+  .command .intel .unit-map button {flex-direction:column; gap:0; padding:5px 1px}
+  .command .intel .brief button {font-size:10px}
+  .command .intel .brief b {font-size:16px}
+  .command .intel-options strong {display:none}
+  .terrain-3d-container button.forest-unit {font-size:11px; padding:2px 5px; min-height:21px}
+}

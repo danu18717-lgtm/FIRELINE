@@ -1,0 +1,15 @@
+Checking Environment ready
+Checking Simulation paused
+Checking Simulation paused
+Checking Simulation paused
+Frontline, held weather and spread layer passed
+Five strategies, CSV and live session isolation passed
+Checking Environment ready
+Checking Simulation paused
+Scenario weather, model validation and separate ignition layer passed
+Checking Attributes reviewed
+Checking Environment ready
+Checking Environment ready
+Checking Simulation paused
+Manual terrain ignition and adaptive launch passed
+External requests [] browser exceptions []

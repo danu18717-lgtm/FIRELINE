@@ -1,0 +1,46 @@
+[
+  {
+    "strategy": "none",
+    "runs": 30,
+    "mean_final_affected_ha": 2267.83,
+    "median_final_affected_ha": 2243.0,
+    "std_final_affected_ha": 167.81,
+    "mean_newly_affected_ha": 2122.5,
+    "containment_success_rate": 0.0,
+    "mean_travel_m": 0.0,
+    "mean_suppressed_cells": 0
+  },
+  {
+    "strategy": "nearest_greedy",
+    "runs": 30,
+    "mean_final_affected_ha": 2158.73,
+    "median_final_affected_ha": 2127.5,
+    "std_final_affected_ha": 177.53,
+    "mean_newly_affected_ha": 2013.4,
+    "containment_success_rate": 0.0,
+    "mean_travel_m": 12986.5,
+    "mean_suppressed_cells": 30.77
+  },
+  {
+    "strategy": "priority_greedy",
+    "runs": 30,
+    "mean_final_affected_ha": 2271,
+    "median_final_affected_ha": 2265.0,
+    "std_final_affected_ha": 133.28,
+    "mean_newly_affected_ha": 2125.67,
+    "containment_success_rate": 0.0,
+    "mean_travel_m": 27989.3,
+    "mean_suppressed_cells": 25.77
+  },
+  {
+    "strategy": "optimized",
+    "runs": 30,
+    "mean_final_affected_ha": 2284.3,
+    "median_final_affected_ha": 2263.0,
+    "std_final_affected_ha": 121.37,
+    "mean_newly_affected_ha": 2138.97,
+    "containment_success_rate": 0.0,
+    "mean_travel_m": 27240.0,
+    "mean_suppressed_cells": 26.13
+  }
+]

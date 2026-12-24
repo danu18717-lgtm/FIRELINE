@@ -1,0 +1,43 @@
+FIRELINE V8 — FINAL EVALUATION REPORT
+============================================================
+
+Architecture: Weighted U-Net Ensemble
+V5 contribution: 65%
+V7 contribution: 35%
+Total parameters: 3,951,266
+Total dataset patches: 18,545
+Independent test patches: 1,689
+Valid test pixels: 6,727,699
+
+INDEPENDENT TEST PERFORMANCE
+------------------------------------------------------------
+accuracy                 : 98.0332%
+average_precision        : 37.2889%
+roc_auc                  : 94.5287%
+precision                : 32.9552%
+recall                   : 55.0106%
+f1                       : 41.2179%
+iou                      : 25.9588%
+Brier score: 0.014619
+
+CONFUSION MATRIX
+True positives: 46,391
+True negatives: 6,548,989
+False positives: 94,379
+False negatives: 37,940
+
+LIMITATIONS
+Severe fire versus non-fire class imbalance
+Accuracy alone is not a sufficient metric
+Prediction scores are not calibrated probabilities
+Historical next-day fire presence prediction only
+Not validated for operational 100m/10min simulation
+High sensitivity modes increase false positives
+Further model selection requires fresh holdout data
+
+Model selected on validation data.
+Independent test thresholds were not optimized.
+Independent test ensemble weights were not optimized.
+Original model weights preserved.
+Probability calibration pending.
+Standalone inference implementation pending.

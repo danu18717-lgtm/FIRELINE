@@ -1,0 +1,181 @@
+{
+  "package_name": "FIRELINE V8 Final Deployment",
+  "version": "8.0",
+  "architecture": "Weighted UNet and Residual UNet",
+  "calibration": "Isotonic Regression",
+  "standalone_inference_ready": true,
+  "cpu_inference_verified": true,
+  "gpu_inference_verified": true,
+  "full_prediction_parity_verified": true,
+  "windows_compatibility_verified": false,
+  "backend_integration_completed": false,
+  "spatial_resolution_m": 1000,
+  "prediction_horizon_hours": 24,
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 2587,
+      "sha256": "a8394fed39ec68e9b297b3083fd7bd166aeed353e3a862070b6faeadc51ad4ad"
+    },
+    {
+      "path": "config/deployment_config.json",
+      "size_bytes": 1616,
+      "sha256": "b8fe0ee6a3828849807a1070e84bbfd14fe33dc84f44bbfa6cdd91bdf3d29dad"
+    },
+    {
+      "path": "config/frozen_model_config.json",
+      "size_bytes": 4236,
+      "sha256": "6612bbade20c697aa2a1fb497ea0f7dd8363f815bad408fafb880cbb583743a7"
+    },
+    {
+      "path": "config/operating_thresholds.csv",
+      "size_bytes": 1201,
+      "sha256": "158443da6f67310eba400e57c9b554c6519f955214c85f81b1f854568cc9b72a"
+    },
+    {
+      "path": "config/optimization_summary.json",
+      "size_bytes": 3422,
+      "sha256": "fbb3dc9a134a6977ab8b9417046ddb335ec9185f6a699d323710cbe619d4196d"
+    },
+    {
+      "path": "config/preprocessing_config.json",
+      "size_bytes": 6383,
+      "sha256": "d1cf5d9ed96c69fb3753f75aa4b20dcbb96596a591fee344f614c517e0bb7d66"
+    },
+    {
+      "path": "fireline/__init__.py",
+      "size_bytes": 48,
+      "sha256": "346525aa53ed92a369240efbaed203620a20994e50ecfae87877c42bba71f0e3"
+    },
+    {
+      "path": "fireline/architectures.py",
+      "size_bytes": 4594,
+      "sha256": "94ef0e23700f1de2bb1e0cc832807686e9d46514dcbde7b083eade03c1579974"
+    },
+    {
+      "path": "fireline/inference.py",
+      "size_bytes": 12980,
+      "sha256": "dc393b65566f8e1db7c966161091b49785f9ea5acef4ab4fe29716ed515fa454"
+    },
+    {
+      "path": "fireline/preprocessing.py",
+      "size_bytes": 8125,
+      "sha256": "47053161a4cf09ec1eb7f0e84fb0a14707abd38d6beecbd92011405eba43ccf9"
+    },
+    {
+      "path": "models/fireline_v5_weights.pt",
+      "size_bytes": 7768999,
+      "sha256": "a5948e48a28f39f338418612709ed1f74a04d054f4acd21282e5d6e374eddbd9"
+    },
+    {
+      "path": "models/fireline_v7_weights.pt",
+      "size_bytes": 8139715,
+      "sha256": "d0a523aac499cbe92abfb159ee6d900f6263277a8ba53fee5332ec9c7ac1a912"
+    },
+    {
+      "path": "models/fireline_v8_calibrator.joblib",
+      "size_bytes": 8884,
+      "sha256": "6fa3e11023107e7a6113ce999288972c99acfbfe2b77985891e1bde2b37e8587"
+    },
+    {
+      "path": "reports/FIRELINE_V8_Final_Report.txt",
+      "size_bytes": 1382,
+      "sha256": "4a20e82223a1b1716f698de06a76f8a9e476e7dd8c28e14e8a1efbc8c5f12e61"
+    },
+    {
+      "path": "reports/architecture_export_report.json",
+      "size_bytes": 1260,
+      "sha256": "40502091e18ff073f153787c7fe5a6f2f3dcfa0b5f79793cf365bb03fe33cd79"
+    },
+    {
+      "path": "reports/calibration_comparison.csv",
+      "size_bytes": 588,
+      "sha256": "0d9e536ab5cdcee0aaa6f39051d11d351c8bb089b59314c4afcb6e7050364fe9"
+    },
+    {
+      "path": "reports/calibration_selection_summary.json",
+      "size_bytes": 658,
+      "sha256": "ae3edc671cdf01d0b1dd6acaa50f1a07c90498c4f0daaaf2348ac026706316b8"
+    },
+    {
+      "path": "reports/calibration_verification_report.json",
+      "size_bytes": 1920,
+      "sha256": "2feb14e58573333db05fd919d2909abbbe2c31a1eeef8dc5e47b9a35a7c3e0e2"
+    },
+    {
+      "path": "reports/cpu_benchmark.csv",
+      "size_bytes": 590,
+      "sha256": "3320a159f06e276e03eaa0d33319735a11eb98248d996fae6a3fe40ccac46f66"
+    },
+    {
+      "path": "reports/cpu_verification_report.json",
+      "size_bytes": 2397,
+      "sha256": "7bdb04469d1f20f7358c495209511a2d2f94e67f4577b73918e31d6e6b0121ac"
+    },
+    {
+      "path": "reports/final_model_leaderboard.csv",
+      "size_bytes": 649,
+      "sha256": "37d2e31ced9a77657f743e36d54e19794df23c54845591dd179b96e60a31650c"
+    },
+    {
+      "path": "reports/full_prediction_parity.csv",
+      "size_bytes": 511,
+      "sha256": "493ef66738a2384463070c023d980527051b19780b16531c9902036675aa5166"
+    },
+    {
+      "path": "reports/full_prediction_parity_report.json",
+      "size_bytes": 2347,
+      "sha256": "a2b5bee00d6455278fe919a152bbc3c0fd01468c4be17ba1573ed21fd5f45cd3"
+    },
+    {
+      "path": "reports/independent_test_report.json",
+      "size_bytes": 4428,
+      "sha256": "481317d3feb3e93fd81c158d77aa3c9024790120c63b9146748d9cbd0e053f16"
+    },
+    {
+      "path": "reports/inference_export_report.json",
+      "size_bytes": 1778,
+      "sha256": "ec5d3c968cfa3358013c1fab445eb27480f705c9eaad8baef89d14acaee22508"
+    },
+    {
+      "path": "reports/operating_mode_parity.csv",
+      "size_bytes": 861,
+      "sha256": "965e2f83cda140f29c7802849c5660b6056a560bb9cedbb8f65f9e6cdc131c28"
+    },
+    {
+      "path": "reports/preprocessing_export_report.json",
+      "size_bytes": 1411,
+      "sha256": "46be6d38abd5734e8b910f0bbb66dc035f1061b3268543688c4493a48b090b85"
+    },
+    {
+      "path": "reports/raw_input_parity.csv",
+      "size_bytes": 218,
+      "sha256": "b794ddba71f8b8cb7bc7ebe56a93a91c02d1ef9987e28a9c626ee4252bb303cf"
+    },
+    {
+      "path": "reports/test_calibration_comparison.csv",
+      "size_bytes": 432,
+      "sha256": "c58b46682fcaee5fdb4dac929c3b7cee8cc42cecc4cd36b202cdef88fb20fd61"
+    },
+    {
+      "path": "reports/test_calibration_curve.png",
+      "size_bytes": 129912,
+      "sha256": "1b95ed9805431dbb20d3d95bcbcb692733c8ed8b8dd1bf4294e36d8d1ca0d228"
+    },
+    {
+      "path": "requirements-reference.txt",
+      "size_bytes": 95,
+      "sha256": "40733657fc8b76be0c67767925a86c8f982170780d9bab744efcc54faa32540b"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 75,
+      "sha256": "0842b7d30ce9200f70b6f7d698c4dad36f0b1f2bb622057b49baa01eaf67c955"
+    },
+    {
+      "path": "tests/smoke_test.py",
+      "size_bytes": 1084,
+      "sha256": "df4152446c461d8caed1f3c52d6f564a194f70cb435f1402defbe86dcd050092"
+    }
+  ]
+}
